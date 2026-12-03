@@ -6,162 +6,162 @@ This project demonstrates the complete data cleaning and exploratory data analys
 
 Project Objectives
 
-? Clean and preprocess raw layoffs data.
+ Clean and preprocess raw layoffs data.
 
-? Remove duplicate records.
+ Remove duplicate records.
 
-? Handle missing and NULL values.
+ Handle missing and NULL values.
 
-? Standardize inconsistent data.
+ Standardize inconsistent data.
 
-? Convert text dates into DATE format.
+ Convert text dates into DATE format.
 
-? Perform SQL-based exploratory data analysis.
+ Perform SQL-based exploratory data analysis.
 
-? Generate meaningful business insights.
+ Generate meaningful business insights.
 
 
 Tools & Technologies
 
-• MySQL
+â€¢ MySQL
 
-• SQL
+â€¢ SQL
 
-• MySQL Workbench
+â€¢ MySQL Workbench
 
-• Git
+â€¢ Git
 
-• GitHub
+â€¢ GitHub
 
 
 SQL Concepts Used
 
-• Data Cleaning
+â€¢ Data Cleaning
 
-• Exploratory Data Analysis (EDA)
+â€¢ Exploratory Data Analysis (EDA)
 
-• Window Functions
+â€¢ Window Functions
 
-• ROW_NUMBER()
+â€¢ ROW_NUMBER()
 
-• Common Table Expressions (CTEs)
+â€¢ Common Table Expressions (CTEs)
 
-• Aggregate Functions
+â€¢ Aggregate Functions
 
-• GROUP BY
+â€¢ GROUP BY
 
-• ORDER BY
+â€¢ ORDER BY
 
-• JOIN
+â€¢ JOIN
 
-• UPDATE
+â€¢ UPDATE
 
-• DELETE
+â€¢ DELETE
 
-• ALTER TABLE
+â€¢ ALTER TABLE
 
-• TRIM()
+â€¢ TRIM()
 
-• STR_TO_DATE()
+â€¢ STR_TO_DATE()
 
-• NULL Handling
+â€¢ NULL Handling
 
 
 Project Structure
 
 SQL-Layoffs-Data-Cleaning-EDA/
 
-??? datasets/
-?   ??? layoffs.csv
-?
-??? sql/
-?   ??? 01_Data_Cleaning.sql
-?   ??? 02_Exploratory_Data_Analysis.sql
-?
-??? screenshots/
-?
-??? README.md
-??? LICENSE
-??? .gitignore
+datasets/
+    layoffs.csv
+
+sql/
+    01_Data_Cleaning.sql
+    02_Exploratory_Data_Analysis.sql
+
+screenshots/
+
+ README.md
+ LICENSE
+ .gitignore
 
 Data Cleaning Process
 
 The following data cleaning steps were performed:
 
-• Created a staging table.
+â€¢ Created a staging table.
 
-• Removed duplicate records using ROW_NUMBER().
+â€¢ Removed duplicate records using ROW_NUMBER().
 
-• Standardized industry names.
+â€¢ Standardized industry names.
 
-• Standardized country values.
+â€¢ Standardized country values.
 
-• Converted blank values into NULL.
+â€¢ Converted blank values into NULL.
 
-• Filled missing industries using self joins.
+â€¢ Filled missing industries using self joins.
 
-• Converted text dates into DATE format.
+â€¢ Converted text dates into DATE format.
 
-• Removed rows with insufficient information.
+â€¢ Removed rows with insufficient information.
 
-• Created the final cleaned dataset.
+â€¢ Created the final cleaned dataset.
 
 
 Exploratory Data Analysis
 
 The following business questions were answered using SQL:
 
-• Which companies laid off the most employees?
+â€¢ Which companies laid off the most employees?
 
-• Which countries experienced the highest layoffs?
+â€¢ Which countries experienced the highest layoffs?
 
-• Which industries were most affected?
+â€¢ Which industries were most affected?
 
-• Which locations had the highest layoffs?
+â€¢ Which locations had the highest layoffs?
 
-• Which funding stages experienced the most layoffs?
+â€¢ Which funding stages experienced the most layoffs?
 
-• Which companies laid off 100% of their workforce?
+â€¢ Which companies laid off 100% of their workforce?
 
-• How did layoffs change over different years?
+â€¢ How did layoffs change over different years?
 
 Business Insights
 
-• Identified companies with the highest cumulative layoffs.
+â€¢ Identified companies with the highest cumulative layoffs.
 
-• Compared layoffs across industries.
+â€¢ Compared layoffs across industries.
 
-• Compared layoffs across countries.
+â€¢ Compared layoffs across countries.
 
-• Analyzed yearly layoff trends.
+â€¢ Analyzed yearly layoff trends.
 
-• Identified companies with complete workforce layoffs.
+â€¢ Identified companies with complete workforce layoffs.
 
-• Evaluated layoffs across different funding stages.
+â€¢ Evaluated layoffs across different funding stages.
 
 Project Screenshots
 
 The screenshots folder contains important SQL query outputs, including:
 
-• Top Companies by Layoffs
+â€¢ Top Companies by Layoffs
 
-• Top Industries by Layoffs
+â€¢ Top Industries by Layoffs
 
-• Top Countries by Layoffs
+â€¢ Top Countries by Layoffs
 
-• Layoffs by Year
+â€¢ Layoffs by Year
 
-• Companies with 100% Layoffs
+â€¢ Companies with 100% Layoffs
 
 Future Improvements
 
-? Create an interactive Power BI dashboard.
+ Create an interactive Power BI dashboard.
 
-? Build Tableau visualizations.
+ Build Tableau visualizations.
 
-? Perform predictive analysis using Python.
+ Perform predictive analysis using Python.
 
-? Develop an end-to-end analytics dashboard.
+ Develop an end-to-end analytics dashboard.
 
 
 
